@@ -1,0 +1,1 @@
+Technical Support is available from the author of this project via e-mail: [mail@till-sanders.de](mailto:till-sanders.de)
