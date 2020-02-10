@@ -14,5 +14,5 @@ You should know how to do the following tasks:
 
 ## Important :warning:
 
-**While this project is licensed unter the MIT license, we urge you to carefully read and follow our [Guidelines](./Guidelines) on how to use it, in order to provide fair, democratic and high quality services.**
+**While this project is licensed unter the MIT license, we urge you to carefully read and follow our [Rules](./Rules) on how to use it, in order to provide fair, democratic and high quality services.**
 
