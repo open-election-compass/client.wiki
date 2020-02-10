@@ -17,6 +17,7 @@ This project is available under the MIT license. Therefore, it is impossible to 
 3. Be transparent.
 4. Communicate early and often.
 5. Set a clear timeline.
+6. Build a team of advisors: Political Scientists, Teachers or Students of political or social science, a Web Developer, a Marketing Specialist and other independent organisations or committed citizens.
 
 # 2. Implementation
 
